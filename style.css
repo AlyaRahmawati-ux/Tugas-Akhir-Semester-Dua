@@ -159,7 +159,7 @@ header {
 /* SKILLS */
 .skill-grid{
     display: grid;
-    grid-template-columns:repeat(auto-fit,minmmax(250px, 1fr));
+    grid-template-columns:repeat(auto-fit,minmax(250px, 1fr));
     gap: 20px;
     margin-top: 30px;
 }
@@ -195,11 +195,6 @@ header {
 .img-pkm {
     width: 400px;
     height: 300px;
-}
-
-.profile-img {
-    width: 120px;
-    height: 120px;
 }
 
 /* CONTACT */

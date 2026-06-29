@@ -1,0 +1,135 @@
+<!-- 
+==============================
+PORTOFOLIO UAS WEB DESIGN
+Nama : Alya Rahmawati
+NIM  : 253050022
+==============================
+ -->
+ <!DOCTYPE html>
+ <html lang="id">
+ <head>
+     <!-- Informasi Website -->
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Portofolio|Alya Rahmawati|253050022</title>
+     <!-- Font Awesome untuk Ikon & Google Fonts Poppins -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+     <!-- CSS -->
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+ 
+     <header>
+         <nav class="navbar">
+             <div class="logo">PORTOFOLIO</div>
+             <ul class="nav-links">
+                 <li><a href="#home">Home</a></li>
+                 <li><a href="#about">About</a></li>
+                 <li><a href="#skills">Skills</a></li>
+                 <li><a href="#portfolio">Portofolio</a></li>
+                 <li><a href="#contact">Contact</a></li>
+             </ul>
+         </nav>
+     </header>
+ 
+     <main>
+         <!-- Section Home dengan Interaksi SATU Coretan Mata -->
+         <section id="home" class="hero-section">
+             <div class="hero-content">
+                 <div class="profile-container" id="profile-area">
+                     <img src="foto-saya.jpg" alt="Foto Profil" class="profile-img">
+                     <!-- Elemen SATU Coretan Mata (Single Path) -->
+                     <svg class="eye-scribble" id="scribble" viewBox="0 0 100 100">
+                         <path d="M48 25 L56 25" stroke="#FF007A" stroke-width="4" fill="none" stroke-linecap="round" />
+                     </svg>
+                 </div>
+                 <p class="hero-greeting">Halo, Saya</p>
+                 <h1 class="hero-name">Alya Rahmawati</h1>
+                 <p class="hero-tagline">Mencair dalam kreativitas dan kode.</h3>
+             </div>
+         </section>
+ 
+         <!-- Section About Me -->
+         <section id="about" class="container">
+             <h2 class="section-title">About Me</h2>
+             <div class="animated-box">
+                 <p>Halo! Saya Alya Rahmawati, mahasiswa Teknologi Komputer yang memiliki ketertarikan pada pengembangan website, desain antarmuka dan teknologi jaringan. Saya senang mempelajari bagaimana sebuah ide dapat diwujudkan menjadi aplikasi atau website yang fungsional dan menarik</p>
+             </div>
+         </section>
+ 
+         <!-- Section Skills -->
+         <section id="skills" class="container">
+             <h2 class="section-title">Skills</h2>
+             <div class="skill-grid">
+                 <div class="animated-box">
+                     <h3>HTML</h3>
+                 </div>
+                 <div class="animated-box">
+                     <h3>CSS</h3>
+                 </div>
+                 <div class="animated-box">
+                     <h3>Canva</h3>
+                     <p>Membuat desain publikasi dan poster.</p>
+                 </div>
+             </div>
+         </section>
+ 
+         <!-- Section Portofolio -->
+         <section id="portfolio" class="container">
+             <h2 class="section-title">Portofolio</h2>
+             <div class="skill-grid">
+                 <div class="animated-box">
+                     <h3>Website Tugas</h3>
+                     <img src="tugas.jpg" alt="Tugas Website" class= "portfolio-img img-tugas">
+                     <a href="https://alyarahmawati-ux.github.io" target="_blank" class="portfolio-card">
+                         <p>Klik Untuk melihat</p>
+                     </a>
+                 </div>
+ 
+                 <div class="animated-box">
+                     <h3>CAMPUS TOUR</h3>
+                     <img src="PKM.jpg" alt="PKM" class= "portfolio-img img-pkm">
+                     <a href="https://www.instagram.com/p/DYDFs0Zk4LJ/igsh=dTNvdDJrMzdyMDNz" target="_blank" class="portfolio-card">
+                         <p>Klik Untuk melihat</p>
+                     </a>
+                 </div>
+             </div>
+         </section>
+ 
+         <!-- Section Contact -->
+         <section id="contact" class="container">
+             <h2 class="section-title">Contact</h2>
+             <div class="contact-list">
+ 
+                 <div class="contact-item">
+                     <span class="contact-label">
+                         <i class="fas fa-envelope"></i>
+                         Gmail:
+                     </span>
+                     <a href="mailto:alyaneng04@gmail.com"class="social-link">alyaneng04@gmail.com </a>
+                 </div>
+                 
+                 <div class="contact-item">
+                     <span class="contact-label">
+                         <i class="fab fa-instagram"></i>
+                         Instagram:
+                     </span>
+                     <a href="https://instagram.com/xiao_alya.09?igsh=MTVwYXc1W5NDBsaw==" target="_blank" class="social-link">xiao_alya.09</a>
+                 </div>
+             </div>
+         </section>
+     </main>
+ 
+     <!-- Tombol Scroll to Top -->
+     <button id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+ 
+     <footer>
+         <p>&copy; 2026 Tugas UAS Web Design.
+         </p>
+     </footer>
+ 
+     <!-- JavaSript-->
+     <script src="script.js"></script>
+ </body>
+ </html>
